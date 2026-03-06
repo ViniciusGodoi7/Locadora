@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<title>Locadora Filmes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Loja - Cadastro de Filme</h1>
+
+<div class="header-actions">
+
+<select id="filtro" onchange="filtrar()">
+<option value="todos">Todos</option>
+<option value="Fantasia">Fantasia</option>
+<option value="Ação">Ação</option>
+<option value="Terror">Terror</option>
+</select>
+
+<button onclick="abrirModal()">+ Novo Filme</button>
+
+</div>
+
+</header>
+
+<main>
+
+<table>
+
+<thead>
+<tr>
+<th>Imagem</th>
+<th>Nome</th>
+<th>Gênero</th>
+<th>Ano</th>
+<th>Classificação</th>
+<th>Produtora</th>
+<th>Ações</th>
+</tr>
+</thead>
+
+<tbody id="dados"></tbody>
+
+</table>
+
+</main>
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<h2>Novo Filme</h2>
+
+<input type="text" id="genero" placeholder="Gênero">
+<input type="text" id="nome" placeholder="Nome">
+<input type="text" id="classificacao" placeholder="Classificação">
+<input type="date" id="ano">
+<input type="text" id="produtora" placeholder="Produtora">
+<input type="text" id="imagem" placeholder="URL da imagem">
+
+<div class="modal-buttons">
+
+<button onclick="salvarFilme()">Salvar</button>
+<button onclick="fecharModal()">Cancelar</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
